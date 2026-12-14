@@ -1,0 +1,52 @@
+{
+  "name": "agent-mainframe",
+  "plugins": [
+    {
+      "name": "challenge",
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "source": {
+        "source": "local",
+        "path": "./plugins/challenge"
+      }
+    },
+    {
+      "name": "deep-search",
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "source": {
+        "source": "local",
+        "path": "./plugins/deep-search"
+      }
+    },
+    {
+      "name": "design-lab",
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "source": {
+        "source": "local",
+        "path": "./plugins/design-lab"
+      }
+    },
+    {
+      "name": "reframe",
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "source": {
+        "source": "local",
+        "path": "./plugins/reframe"
+      }
+    }
+  ],
+  "interface": {
+    "displayName": "Agent Mainframe"
+  }
+}

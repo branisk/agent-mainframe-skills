@@ -1,0 +1,15 @@
+*
+!.gitignore
+!README.md
+!.agents/
+!.agents/plugins/
+!.agents/plugins/marketplace.json
+!plugins/
+!plugins/*/
+!plugins/*/.codex-plugin/
+!plugins/*/.codex-plugin/plugin.json
+!plugins/*/skills/
+!plugins/*/skills/*/
+!plugins/*/skills/*/SKILL.md
+!instructions/
+!instructions/README.md

@@ -1,0 +1,6 @@
+{
+  "name": "challenge",
+  "version": "1.0.0",
+  "description": "Critically review an idea, design, code change, data claim or recommendation. Use for challenge this, push back, poke holes, are you sure, what am I missing, or a request for an independent second opinion.",
+  "skills": "./skills/"
+}

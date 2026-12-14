@@ -1,0 +1,6 @@
+{
+  "name": "design-lab",
+  "version": "1.0.0",
+  "description": "Generate and compare multiple clickable prototypes in parallel for a page, feature or workflow. Use for design exploration, alternate layouts and interactive mockups.",
+  "skills": "./skills/"
+}

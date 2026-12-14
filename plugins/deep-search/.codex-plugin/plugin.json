@@ -1,0 +1,6 @@
+{
+  "name": "deep-search",
+  "version": "1.0.0",
+  "description": "Do deep internet research for product and data discovery. Use for deep research, dig deeper, find more shops to preorder from, discover obscure retailers, locate public data, datasets, feeds or APIs, compare sources, or fill missing market or product data.",
+  "skills": "./skills/"
+}

@@ -1,0 +1,6 @@
+{
+  "name": "reframe",
+  "version": "1.0.0",
+  "description": "Reconsider the approach to a problem. Use when asked to reframe, rethink from scratch, step back, try a different angle, or when repeated attempts fail or the user says the reasoning is wrong.",
+  "skills": "./skills/"
+}
