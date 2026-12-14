@@ -1,0 +1,6 @@
+{
+  "name": "reflect",
+  "version": "1.0.0",
+  "description": "Review a completed task, failed attempt or recurring correction. Use for reflect, retrospective, what did we learn, what went wrong, or how do we prevent this next time.",
+  "skills": "./skills/"
+}
